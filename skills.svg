@@ -1,0 +1,65 @@
+<svg width="100%" height="260" viewBox="0 0 1200 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="barFill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0066ff"/>
+      <stop offset="100%" stop-color="#00e5ff"/>
+    </linearGradient>
+    <filter id="glowS" x="-40%" y="-200%" width="180%" height="500%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="gridS" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#0d3157" stroke-width="0.5" opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" rx="16" fill="#040b16"/>
+  <rect width="1200" height="260" rx="16" fill="url(#gridS)"/>
+  <rect x="1" y="1" width="1198" height="258" rx="15" fill="none" stroke="#0d3157" stroke-width="2"/>
+
+  <text x="30" y="38" font-family="Consolas, monospace" font-size="18" fill="#00d9ff" font-weight="700">DIAGNOSTIC :: CORE COMPETENCIES</text>
+  <circle cx="1160" cy="32" r="5" fill="#33ff9c"><animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/></circle>
+
+  <!-- skill rows: label, track, animated fill, % -->
+  <g font-family="Consolas, monospace" font-size="14" fill="#c9e8ff">
+    <!-- Python -->
+    <text x="30" y="76">Python / Automation</text>
+    <rect x="330" y="63" width="760" height="14" rx="7" fill="#04121f" stroke="#1c6fa8" stroke-width="1"/>
+    <rect x="333" y="66" width="0" height="8" rx="4" fill="url(#barFill)" filter="url(#glowS)">
+      <animate attributeName="width" values="0;680;680" keyTimes="0;0.6;1" dur="3.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="1100" y="76" fill="#7fd6ff">90%</text>
+
+    <!-- HTML/CSS -->
+    <text x="30" y="112">HTML &amp; CSS</text>
+    <rect x="330" y="99" width="760" height="14" rx="7" fill="#04121f" stroke="#1c6fa8" stroke-width="1"/>
+    <rect x="333" y="102" width="0" height="8" rx="4" fill="url(#barFill)" filter="url(#glowS)">
+      <animate attributeName="width" values="0;646;646" keyTimes="0;0.6;1" dur="3.5s" begin="0.2s" repeatCount="indefinite"/>
+    </rect>
+    <text x="1100" y="112" fill="#7fd6ff">85%</text>
+
+    <!-- JavaScript -->
+    <text x="30" y="148">JavaScript</text>
+    <rect x="330" y="135" width="760" height="14" rx="7" fill="#04121f" stroke="#1c6fa8" stroke-width="1"/>
+    <rect x="333" y="138" width="0" height="8" rx="4" fill="url(#barFill)" filter="url(#glowS)">
+      <animate attributeName="width" values="0;570;570" keyTimes="0;0.6;1" dur="3.5s" begin="0.4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="1100" y="148" fill="#7fd6ff">75%</text>
+
+    <!-- C -->
+    <text x="30" y="184">C &amp; Data Structures</text>
+    <rect x="330" y="171" width="760" height="14" rx="7" fill="#04121f" stroke="#1c6fa8" stroke-width="1"/>
+    <rect x="333" y="174" width="0" height="8" rx="4" fill="url(#barFill)" filter="url(#glowS)">
+      <animate attributeName="width" values="0;608;608" keyTimes="0;0.6;1" dur="3.5s" begin="0.6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="1100" y="184" fill="#7fd6ff">80%</text>
+
+    <!-- AI / Assistant systems -->
+    <text x="30" y="220">AI Assistant Systems</text>
+    <rect x="330" y="207" width="760" height="14" rx="7" fill="#04121f" stroke="#1c6fa8" stroke-width="1"/>
+    <rect x="333" y="210" width="0" height="8" rx="4" fill="url(#barFill)" filter="url(#glowS)">
+      <animate attributeName="width" values="0;646;646" keyTimes="0;0.6;1" dur="3.5s" begin="0.8s" repeatCount="indefinite"/>
+    </rect>
+    <text x="1100" y="220" fill="#7fd6ff">85%</text>
+  </g>
+</svg>
