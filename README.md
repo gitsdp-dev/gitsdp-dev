@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated 3D robotic banner (SMIL-animated SVG, renders live on GitHub) -->
-<img src="assets/banner.svg" width="100%" alt="CodeCrafters — gitsdp-dev banner"/>
+<img src="banner.svg" width="100%" alt="CodeCrafters — gitsdp-dev banner"/>
 
 <!-- Animated typing tagline -->
 <a href="https://github.com/gitsdp-dev">
