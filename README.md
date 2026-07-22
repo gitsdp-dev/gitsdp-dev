@@ -110,10 +110,10 @@ A multi-page football league site built in plain HTML/CSS and vanilla JS — no 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=gitsdp-dev&show_icons=true&count_private=true&hide_border=true&theme=dark&bg_color=060d17&title_color=00d9ff&icon_color=00d9ff&text_color=c9d1d9&ring_color=0066ff" alt="GitHub Stats" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=gitsdp-dev&show_icons=true&hide_border=true&theme=dark&bg_color=060d17&title_color=00d9ff&icon_color=00d9ff&text_color=c9d1d9&ring_color=0066ff" alt="GitHub Stats" height="165"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=gitsdp-dev&hide_border=true&background=060d17&stroke=0066ff&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=6f8faf" alt="GitHub Streak" height="165"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gitsdp-dev&layout=compact&hide_border=true&theme=dark&bg_color=060d17&title_color=00d9ff&text_color=c9d1d9" alt="Top Languages" height="165"/>
+<img src="metrics.yml" alt="Top Languages" height="165"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=gitsdp-dev&bg_color=060d17&color=00d9ff&line=0066ff&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph"/>
 
