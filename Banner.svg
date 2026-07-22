@@ -1,0 +1,124 @@
+<svg width="100%" height="280" viewBox="0 0 1200 280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020611"/>
+      <stop offset="45%" stop-color="#04122b"/>
+      <stop offset="100%" stop-color="#02060f"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#123a5e"/>
+      <stop offset="50%" stop-color="#0a2038"/>
+      <stop offset="100%" stop-color="#051222"/>
+    </linearGradient>
+    <linearGradient id="glowText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5ad4ff"/>
+      <stop offset="50%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#3f8dff"/>
+    </linearGradient>
+    <radialGradient id="eyeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#aef6ff"/>
+      <stop offset="60%" stop-color="#00d9ff"/>
+      <stop offset="100%" stop-color="#0066aa" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0d3157" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <rect width="1200" height="280" fill="url(#grid)"/>
+
+  <!-- scanning sweep -->
+  <rect x="-200" y="0" width="200" height="280" fill="#00d9ff" opacity="0.06">
+    <animate attributeName="x" from="-200" to="1200" dur="5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- circuit traces -->
+  <g stroke="#1c6fa8" stroke-width="2" fill="none" opacity="0.8">
+    <path id="trace1" d="M0,40 H160 L190,70 H420 L450,40 H760 L790,70 H1200">
+      <animate attributeName="stroke-dasharray" values="0,2000;2000,0" dur="6s" repeatCount="indefinite"/>
+    </path>
+    <path id="trace2" d="M0,240 H120 L150,210 H520 L550,240 H900 L930,210 H1200">
+      <animate attributeName="stroke-dasharray" values="0,2000;2000,0" dur="7s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g fill="#00d9ff">
+    <circle cx="190" cy="70" r="4">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="450" cy="40" r="4">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="790" cy="70" r="4">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="1.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="150" cy="210" r="4">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="1.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="930" cy="210" r="4">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- robot head (isometric / 3D styled) -->
+  <g transform="translate(70,85)">
+    <!-- antenna -->
+    <line x1="55" y1="0" x2="55" y2="-22" stroke="#3f8dff" stroke-width="3"/>
+    <circle cx="55" cy="-26" r="6" fill="url(#eyeGlow)">
+      <animate attributeName="r" values="5;7;5" dur="2s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- head top face (3D top plane) -->
+    <polygon points="10,10 100,10 118,0 28,0" fill="#1a4a72"/>
+    <!-- head front face -->
+    <rect x="10" y="10" width="90" height="90" rx="12" fill="url(#steel)" stroke="#2f7fb8" stroke-width="2"/>
+    <!-- head side face (3D depth) -->
+    <polygon points="100,10 118,0 118,90 100,100" fill="#061a2e"/>
+
+    <!-- eyes -->
+    <rect x="28" y="42" width="26" height="14" rx="4" fill="url(#eyeGlow)" filter="url(#softGlow)">
+      <animate attributeName="opacity" values="1;0.15;1" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="60" y="42" width="26" height="14" rx="4" fill="url(#eyeGlow)" filter="url(#softGlow)">
+      <animate attributeName="opacity" values="1;0.15;1" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- mouth grille -->
+    <rect x="30" y="72" width="56" height="6" rx="2" fill="#0c2a45" stroke="#1c6fa8" stroke-width="1"/>
+    <rect x="30" y="82" width="56" height="6" rx="2" fill="#0c2a45" stroke="#1c6fa8" stroke-width="1"/>
+  </g>
+
+  <!-- glowing name -->
+  <text x="230" y="130" font-family="Consolas, 'Courier New', monospace" font-size="46" font-weight="700"
+        fill="url(#glowText)" filter="url(#softGlow)">CodeCrafters</text>
+  <text x="230" y="130" font-family="Consolas, 'Courier New', monospace" font-size="46" font-weight="700"
+        fill="none" stroke="#00e5ff" stroke-width="0.6" opacity="0.5">CodeCrafters</text>
+
+  <!-- typed subtitle with blinking cursor -->
+  <text x="232" y="168" font-family="Consolas, 'Courier New', monospace" font-size="19" fill="#7fd6ff" opacity="0.9">
+    &gt; gitsdp-dev :: building AI &amp; developer tools
+  </text>
+  <rect x="653" y="154" width="10" height="18" fill="#7fd6ff">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- status bar -->
+  <text x="232" y="200" font-family="Consolas, monospace" font-size="14" fill="#3f8dff" opacity="0.85">
+    [ONLINE] Bishnupur, West Bengal, IN &#8226; Focused Mode
+  </text>
+  <circle cx="222" cy="196" r="5" fill="#33ff9c">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- bottom border pulse -->
+  <rect x="0" y="274" width="1200" height="3" fill="#00d9ff" opacity="0.7">
+    <animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.6s" repeatCount="indefinite"/>
+  </rect>
+</svg>
