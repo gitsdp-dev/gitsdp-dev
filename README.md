@@ -4,7 +4,7 @@
 <img src="banner.svg" width="100%" alt="CodeCrafters — gitsdp-dev"/>
 
 <a href="https://github.com/gitsdp-dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=00D9FF&center=true&vCenter=true&width=700&lines=%3E+booting+CodeCrafters+core...;AI+%2B+Developer+Tools+%2B+Web+Tech;Building+J.A.R.V.I.S+%E2%80%94+an+AI+assistant;Building+and+Farming+A.U.R.A+%E2%80%94+an+AI+assistantEvery+commit+is+another+system+upgrade." alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=00D9FF&center=true&vCenter=true&width=700&lines=%3E+booting+CodeCrafters+core...;AI+%2B+Developer+Tools+%2B+Web+Tech;Building+J.A.R.V.I.S+%E2%80%94+an+AI+assistant;Building+and+Farming+A.U.R.A;Every+commit+is+another+system+upgrade." alt="Typing SVG"/>
 </a>
 
 <br/>
