@@ -124,7 +124,7 @@ A multi-page football league site built in plain HTML/CSS and vanilla JS — no 
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-codecrafters--home.vercel.app-00d9ff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=001a33)](https://codecrafters-home.vercel.app/)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-codecrafters__org__2011sdp-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=001a33)](https://www.instagram.com/codecrafters_org_2011sdp/)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-codecrafters__org__2011sdp-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=001a33)](https://www.instagram.com/codecrafters._org)
 [![GitHub](https://img.shields.io/badge/GITHUB-gitsdp--dev-0066ff?style=for-the-badge&logo=github&logoColor=white&labelColor=001a33)](https://github.com/gitsdp-dev)
 
 </div>
