@@ -59,13 +59,13 @@ mode:         [ 🎯 FOCUSING ]
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 J.A.R.V.I.S — AI Assistant
+### 🧠 A.U.R.A — AI Assistant
 An open-source, Iron-Man-inspired AI assistant with voice interaction, computer control, screen understanding, workflow automation, and intelligent task execution.
 
 `Python` `PyQt6` `Automation` `Voice AI`
 
-[![Repo](https://img.shields.io/badge/OPEN-J.A.R.V.I.S_v3-00d9ff?style=flat-square&logo=github&logoColor=white&labelColor=001a33)](https://github.com/gitsdp-dev/J.A.R.V.I.S_v3---CodeCrafters)
-[![Repo](https://img.shields.io/badge/OPEN-J.A.R.V.I.S_v2-0066ff?style=flat-square&logo=github&logoColor=white&labelColor=001a33)](https://github.com/gitsdp-dev/J.A.R.V.I.S-v2---CodeCrafters)
+[![Repo](https://img.shields.io/badge/OPEN-A.U.R.A_v2-00d9ff?style=flat-square&logo=github&logoColor=white&labelColor=001a33)](https://github.com/gitsdp-dev/A.U.R.A_v2-CodeCrafters)
+[![Repo](https://img.shields.io/badge/OPEN-A.U.R.A_v1-0066ff?style=flat-square&logo=github&logoColor=white&labelColor=001a33)](https://github.com/gitsdp-dev/A.U.R.A-CodeCrafters)
 
 </td>
 <td width="50%" valign="top">
